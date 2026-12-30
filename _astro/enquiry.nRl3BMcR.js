@@ -1,0 +1,2 @@
+var e=`hello@imperatexsourcing.com`;function t(t){let n=new FormData(t),r=e=>String(n.get(e)??``).trim(),i=r(`name`),a=r(`company`),o=[`Handicraft sourcing enquiry`,i&&`from ${i}`,a&&`(${a})`].filter(Boolean).join(` `),s=[`Name: ${i}`,`Company: ${a}`,`Phone: ${r(`phone`)}`,`Email: ${r(`email`)}`,`Product category: ${r(`category`)}`,`Quantity needed: ${r(`quantity`)||`Not specified`}`,``,`Message:`,r(`message`)];return`mailto:${e}?subject=${encodeURIComponent(o)}&body=${encodeURIComponent(s.join(`
+`))}`}export{t as n,e as t};
