@@ -1,1 +1,0 @@
-import{n,t}from"./enquiry.nRl3BMcR.js";var e=document.querySelector(`[data-enquiry-form]`),r=document.querySelector(`[data-form-status]`);e instanceof HTMLFormElement&&e.addEventListener(`submit`,i=>{i.preventDefault(),window.location.href=n(e),r&&(r.textContent=`Opening your email app addressed to ${t}.`,r.classList.remove(`hidden`))});
